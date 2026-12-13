@@ -23,6 +23,11 @@ At most two clarification rounds, then assumptions are recorded. An optional sec
 - Pay is often undisclosed (especially in India), and period inference is a heuristic.
 - Skill alias merging covers only a short list.
 - The confidence thresholds are chosen by judgement, not validated.
+- Skill shares were low in my runs (often 5% or less), so skill rankings are weak evidence.
+- The summary can claim more than the data shows, such as talent supply or how quickly candidates find jobs.
+- The suggested job title sometimes reads like a report heading instead of a job ad title.
+- The currency box is not validated. A wrong entry falls back to local currency with only a note in the run notes.
+- The model chooses the search titles, but the code overrides its location and date filters for consistency.
 
 ## What's next
 Full descriptions from a second source, embedding-based skill merging, persistent checkpoints and a
