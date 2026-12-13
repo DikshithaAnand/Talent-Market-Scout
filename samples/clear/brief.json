@@ -1,9 +1,9 @@
 {
-  "summary": "In Bangalore, 62 data analyst roles were analyzed, with 23 posted in the last week and a median posting age of nine days. Top employers include Eurofins GSC IT DC, Smiths Detection, and JPMorganChase, reflecting strong demand across a range of skills such as SQL, data, AI, and analytics. Median annual compensation is INR 1,450,000, indicating competitive pay levels.",
+  "summary": "The Bangalore market for Data Analysts shows a healthy number of openings and a diverse set of employers, indicating a competitive environment. Salary ranges are moderate with a median of 1.45\u202fM INR per year, and key skills such as SQL, data analytics, and AI are in demand. Candidates should highlight experience in SQL and data analytics to stand out.",
   "demand": {
-    "postings_analysed": 62,
+    "postings_analysed": 60,
     "api_total_matches": 63,
-    "posted_last_7_days": 23,
+    "posted_last_7_days": 22,
     "median_age_days": 9,
     "top_employers": [
       [
@@ -41,28 +41,28 @@
   "skills": [
     {
       "skill": "sql",
-      "postings": 7,
-      "share_pct": 11
+      "postings": 5,
+      "share_pct": 8
     },
     {
       "skill": "data",
-      "postings": 6,
-      "share_pct": 10
-    },
-    {
-      "skill": "ai",
       "postings": 5,
       "share_pct": 8
     },
     {
       "skill": "analytics",
-      "postings": 5,
-      "share_pct": 8
+      "postings": 4,
+      "share_pct": 7
     },
     {
-      "skill": "business intelligence",
+      "skill": "data science",
       "postings": 4,
-      "share_pct": 6
+      "share_pct": 7
+    },
+    {
+      "skill": "ai",
+      "postings": 3,
+      "share_pct": 5
     },
     {
       "skill": "data analytics",
@@ -70,12 +70,7 @@
       "share_pct": 5
     },
     {
-      "skill": "python",
-      "postings": 3,
-      "share_pct": 5
-    },
-    {
-      "skill": "data science",
+      "skill": "business intelligence",
       "postings": 3,
       "share_pct": 5
     },
@@ -88,13 +83,18 @@
       "skill": "power bi",
       "postings": 2,
       "share_pct": 3
+    },
+    {
+      "skill": "intelligent automation",
+      "postings": 2,
+      "share_pct": 3
     }
   ],
   "insights": [
     {
-      "finding": "23 of 62 relevant postings are from the last 7 days.",
+      "finding": "22 of 60 relevant postings are from the last 7 days.",
       "confidence": "High",
-      "postings": 62
+      "postings": 60
     },
     {
       "finding": "Median disclosed pay is INR 1,450,000 a year; middle 50% 1,100,000 to 1,600,000.",
@@ -102,29 +102,29 @@
       "postings": 5
     },
     {
-      "finding": "sql appears in 11% of postings.",
-      "confidence": "Low",
-      "postings": 7
-    },
-    {
-      "finding": "data appears in 10% of postings.",
-      "confidence": "Low",
-      "postings": 6
-    },
-    {
-      "finding": "ai appears in 8% of postings.",
+      "finding": "sql appears in 8% of postings.",
       "confidence": "Low",
       "postings": 5
+    },
+    {
+      "finding": "data appears in 8% of postings.",
+      "confidence": "Low",
+      "postings": 5
+    },
+    {
+      "finding": "analytics appears in 7% of postings.",
+      "confidence": "Low",
+      "postings": 4
     }
   ],
   "recommendations": {
-    "job_title": "Data Analyst Talent Market \u2013 Bangalore",
+    "job_title": "Data Analyst",
     "lead_skills": [
       "sql",
       "data",
-      "ai",
       "analytics",
-      "business intelligence"
+      "data science",
+      "ai"
     ],
     "salary_band": [
       1100000,
@@ -133,14 +133,14 @@
     "currency": "INR"
   },
   "hiring_outlook": "Competitive",
-  "outlook_reason": "A high volume of postings and multiple active employers create a competitive hiring environment.",
+  "outlook_reason": "Many employers and many openings",
   "run_notes": {
     "questions_and_answers": [],
     "search_plan": {
       "titles": [
         "Data Analyst",
         "Business Analyst",
-        "Data Analyst \u2013 BI"
+        "Data Scientist"
       ],
       "country": "in",
       "where": "Bangalore",
@@ -150,7 +150,7 @@
     },
     "retries": 0,
     "postings_fetched": 62,
-    "postings_relevant": 62,
+    "postings_relevant": 60,
     "assumptions": [
       "Skills come from Adzuna's shortened descriptions, so they are likely under-counted.",
       "Salaries marked as Adzuna estimates are excluded; pay period is inferred from size."

@@ -1,139 +1,139 @@
 {
-  "summary": "Austin\u2019s engineering market shows a healthy mix of demand and supply, with a strong presence of top employers and a steady stream of new postings. The median salary remains competitive, reflecting the city\u2019s appeal to skilled professionals. Overall, the market is balanced, offering good opportunities for both employers and candidates.",
+  "summary": "The Houston software engineering market shows a healthy number of job postings and a diverse set of employers, indicating a competitive environment for talent. Candidates with experience in Java, AI, and Python are in demand, while specialized skills such as Databricks and distributed systems add value. Salary ranges are competitive, reflecting the high demand for skilled engineers in the region.",
   "demand": {
-    "postings_analysed": 98,
-    "api_total_matches": 408,
-    "posted_last_7_days": 53,
-    "median_age_days": 7,
+    "postings_analysed": 91,
+    "api_total_matches": 133,
+    "posted_last_7_days": 40,
+    "median_age_days": 9,
     "top_employers": [
       [
         "Elastic",
         12
       ],
       [
-        "Oracle Corporation",
+        "JPMorgan Chase",
+        10
+      ],
+      [
+        "JPMorganChase",
+        7
+      ],
+      [
+        "Deloitte",
+        6
+      ],
+      [
+        "JPMorgan Chase Bank, N.A.",
         5
-      ],
-      [
-        "Emerson",
-        4
-      ],
-      [
-        "Charles Schwab",
-        3
-      ],
-      [
-        "Procore",
-        3
       ]
     ]
   },
   "compensation": {
     "currency": "USD",
     "period": "year",
-    "disclosed": 16,
-    "disclosed_share_pct": 16,
-    "median": 164850,
-    "p25": 132125,
-    "p75": 191000,
+    "disclosed": 11,
+    "disclosed_share_pct": 12,
+    "median": 140000,
+    "p25": 106575,
+    "p75": 149650,
     "note": null
   },
   "skills": [
     {
-      "skill": "ai",
-      "postings": 18,
-      "share_pct": 18
-    },
-    {
-      "skill": "cloud",
-      "postings": 6,
-      "share_pct": 6
-    },
-    {
-      "skill": "cloud-native",
-      "postings": 5,
-      "share_pct": 5
-    },
-    {
-      "skill": "c++",
-      "postings": 5,
-      "share_pct": 5
-    },
-    {
       "skill": "java",
-      "postings": 5,
-      "share_pct": 5
+      "postings": 9,
+      "share_pct": 10
     },
     {
-      "skill": "search",
-      "postings": 5,
-      "share_pct": 5
-    },
-    {
-      "skill": "linux",
-      "postings": 4,
-      "share_pct": 4
+      "skill": "ai",
+      "postings": 8,
+      "share_pct": 9
     },
     {
       "skill": "python",
+      "postings": 6,
+      "share_pct": 7
+    },
+    {
+      "skill": "databricks",
       "postings": 4,
       "share_pct": 4
     },
     {
-      "skill": "typescript",
+      "skill": "apis",
       "postings": 3,
       "share_pct": 3
     },
     {
-      "skill": "c",
+      "skill": "c++",
       "postings": 3,
       "share_pct": 3
+    },
+    {
+      "skill": "c/c++",
+      "postings": 3,
+      "share_pct": 3
+    },
+    {
+      "skill": "sql",
+      "postings": 3,
+      "share_pct": 3
+    },
+    {
+      "skill": "agile",
+      "postings": 2,
+      "share_pct": 2
+    },
+    {
+      "skill": "distributed systems",
+      "postings": 2,
+      "share_pct": 2
     }
   ],
   "insights": [
     {
-      "finding": "53 of 98 relevant postings are from the last 7 days.",
+      "finding": "40 of 91 relevant postings are from the last 7 days.",
       "confidence": "High",
-      "postings": 98
+      "postings": 91
     },
     {
-      "finding": "Median disclosed pay is USD 164,850 a year; middle 50% 132,125 to 191,000.",
+      "finding": "Median disclosed pay is USD 140,000 a year; middle 50% 106,575 to 149,650.",
       "confidence": "Medium",
-      "postings": 16
+      "postings": 11
     },
     {
-      "finding": "ai appears in 18% of postings.",
-      "confidence": "Medium",
-      "postings": 18
+      "finding": "java appears in 10% of postings.",
+      "confidence": "Low",
+      "postings": 9
     },
     {
-      "finding": "cloud appears in 6% of postings.",
+      "finding": "ai appears in 9% of postings.",
+      "confidence": "Low",
+      "postings": 8
+    },
+    {
+      "finding": "python appears in 7% of postings.",
       "confidence": "Low",
       "postings": 6
-    },
-    {
-      "finding": "cloud-native appears in 5% of postings.",
-      "confidence": "Low",
-      "postings": 5
     }
   ],
   "recommendations": {
-    "job_title": "Austin Engineering Talent Market Brief",
+    "job_title": "Software Engineer",
     "lead_skills": [
+      "java",
       "ai",
-      "cloud",
-      "cloud-native",
-      "c++",
-      "java"
+      "python",
+      "databricks",
+      "apis"
     ],
     "salary_band": [
-      132125,
-      191000
+      106575,
+      149650
     ],
     "currency": "USD"
   },
   "hiring_outlook": "Competitive",
-  "outlook_reason": "Many employers and many openings indicate a competitive environment.",
+  "outlook_reason": "High volume of postings and multiple top employers create a competitive hiring landscape.",
   "run_notes": {
     "questions_and_answers": [
       {
@@ -147,24 +147,24 @@
         "questions": [
           "Which city in Texas should the role be based in?"
         ],
-        "answer": "Austin"
+        "answer": "Houston"
       }
     ],
     "search_plan": {
       "titles": [
         "Software Engineer",
-        "Software Developer",
-        "Full Stack Software Engineer"
+        "Senior Software Engineer",
+        "Software Development Engineer"
       ],
       "country": "us",
-      "where": "Austin",
+      "where": "Houston",
       "max_days_old": 30,
       "title_only": true,
       "target": 60
     },
     "retries": 0,
-    "postings_fetched": 98,
-    "postings_relevant": 98,
+    "postings_fetched": 94,
+    "postings_relevant": 91,
     "assumptions": [
       "Skills come from Adzuna's shortened descriptions, so they are likely under-counted.",
       "Salaries marked as Adzuna estimates are excluded; pay period is inferred from size."

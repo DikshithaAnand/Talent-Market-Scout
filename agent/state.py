@@ -28,7 +28,7 @@ class BatchFacts(BaseModel):
 
 class Narrative(BaseModel):
     summary: str = Field(description="2-3 sentences")
-    suggested_title: str
+    suggested_title: str = Field(description="A job title to put on the job ad, e.g. 'Junior Data Analyst'. Not a report heading.")
     outlook: Literal["Favourable", "Competitive", "Hard to fill"]
     outlook_reason: str = Field(description="One line")
 
