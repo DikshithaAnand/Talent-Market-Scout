@@ -47,6 +47,7 @@ def assess(state: State):
         "You triage hiring requests before a job search. The request is unclear if the role spans several "
         "professions (e.g. 'Engineer') or the location is missing or ambiguous (e.g. a large state where one "
         "city may be meant). A specific role plus a known city is clear: do not ask about optional details. "
+        "If the role is vague, always ask which discipline. Never ask about seniority. "
         "Use earlier answers. If an answer is still vague and clarification_rounds is 2, pick the most likely "
         "reading and list it in assumptions.")
     user = json.dumps({"request": state["request"], "answers": state["qa"],

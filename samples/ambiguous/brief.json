@@ -1,175 +1,171 @@
 {
-  "summary": "The Bangalore engineer market shows strong demand with over ninety recent postings and a diverse set of employers, including major tech firms. Salary ranges are broad, reflecting varied roles and experience levels, while common skills such as AWS, Python, and Java dominate the requirements.",
+  "summary": "Austin\u2019s engineering market shows a healthy mix of demand and supply, with a strong presence of top employers and a steady stream of new postings. The median salary remains competitive, reflecting the city\u2019s appeal to skilled professionals. Overall, the market is balanced, offering good opportunities for both employers and candidates.",
   "demand": {
-    "postings_analysed": 93,
-    "api_total_matches": 755,
-    "posted_last_7_days": 23,
-    "median_age_days": 19,
+    "postings_analysed": 98,
+    "api_total_matches": 408,
+    "posted_last_7_days": 53,
+    "median_age_days": 7,
     "top_employers": [
       [
-        "Amazon",
-        6
+        "Elastic",
+        12
       ],
       [
-        "ADCI - Karnataka",
+        "Oracle Corporation",
         5
       ],
       [
-        "EXL",
+        "Emerson",
+        4
+      ],
+      [
+        "Charles Schwab",
         3
       ],
       [
-        "Egis Group",
-        3
-      ],
-      [
-        "SanDisk",
+        "Procore",
         3
       ]
     ]
   },
   "compensation": {
-    "currency": "INR",
+    "currency": "USD",
     "period": "year",
-    "disclosed": 21,
-    "disclosed_share_pct": 23,
-    "median": 800000,
-    "p25": 500000,
-    "p75": 2250000,
+    "disclosed": 16,
+    "disclosed_share_pct": 16,
+    "median": 164850,
+    "p25": 132125,
+    "p75": 191000,
     "note": null
   },
   "skills": [
     {
-      "skill": "aws",
+      "skill": "ai",
+      "postings": 18,
+      "share_pct": 18
+    },
+    {
+      "skill": "cloud",
       "postings": 6,
       "share_pct": 6
     },
     {
-      "skill": "python",
+      "skill": "cloud-native",
+      "postings": 5,
+      "share_pct": 5
+    },
+    {
+      "skill": "c++",
       "postings": 5,
       "share_pct": 5
     },
     {
       "skill": "java",
+      "postings": 5,
+      "share_pct": 5
+    },
+    {
+      "skill": "search",
+      "postings": 5,
+      "share_pct": 5
+    },
+    {
+      "skill": "linux",
       "postings": 4,
       "share_pct": 4
     },
     {
-      "skill": "react",
+      "skill": "python",
       "postings": 4,
       "share_pct": 4
     },
     {
-      "skill": "cad",
+      "skill": "typescript",
       "postings": 3,
       "share_pct": 3
     },
     {
-      "skill": "graphql",
+      "skill": "c",
       "postings": 3,
       "share_pct": 3
-    },
-    {
-      "skill": "artificial intelligence",
-      "postings": 3,
-      "share_pct": 3
-    },
-    {
-      "skill": "git",
-      "postings": 2,
-      "share_pct": 2
-    },
-    {
-      "skill": "mysql",
-      "postings": 2,
-      "share_pct": 2
-    },
-    {
-      "skill": "redis",
-      "postings": 2,
-      "share_pct": 2
     }
   ],
   "insights": [
     {
-      "finding": "23 of 93 relevant postings are from the last 7 days.",
+      "finding": "53 of 98 relevant postings are from the last 7 days.",
       "confidence": "High",
-      "postings": 93
+      "postings": 98
     },
     {
-      "finding": "Median disclosed pay is INR 800,000 a year; middle 50% 500,000 to 2,250,000.",
+      "finding": "Median disclosed pay is USD 164,850 a year; middle 50% 132,125 to 191,000.",
       "confidence": "Medium",
-      "postings": 21
+      "postings": 16
     },
     {
-      "finding": "aws appears in 6% of postings.",
+      "finding": "ai appears in 18% of postings.",
+      "confidence": "Medium",
+      "postings": 18
+    },
+    {
+      "finding": "cloud appears in 6% of postings.",
       "confidence": "Low",
       "postings": 6
     },
     {
-      "finding": "python appears in 5% of postings.",
+      "finding": "cloud-native appears in 5% of postings.",
       "confidence": "Low",
       "postings": 5
-    },
-    {
-      "finding": "java appears in 4% of postings.",
-      "confidence": "Low",
-      "postings": 4
     }
   ],
   "recommendations": {
-    "job_title": "Engineer Talent Market in Bangalore \u2013 Competitive Landscape",
+    "job_title": "Austin Engineering Talent Market Brief",
     "lead_skills": [
-      "aws",
-      "python",
-      "java",
-      "react",
-      "cad"
+      "ai",
+      "cloud",
+      "cloud-native",
+      "c++",
+      "java"
     ],
     "salary_band": [
-      500000,
-      2250000
+      132125,
+      191000
     ],
-    "currency": "INR"
+    "currency": "USD"
   },
   "hiring_outlook": "Competitive",
-  "outlook_reason": "High volume of postings and multiple active employers create a competitive hiring environment.",
+  "outlook_reason": "Many employers and many openings indicate a competitive environment.",
   "run_notes": {
     "questions_and_answers": [
       {
         "questions": [
-          "Could you specify the engineering discipline (e.g., software, mechanical, electrical) you are looking for?",
-          "Which city or region in Texas would you prefer for this role?",
-          "Do you have a preferred seniority level (e.g., junior, mid, senior) for the engineer?"
+          "Which engineering discipline are you looking for (e.g., software, civil, mechanical, electrical, etc.)?",
+          "Which city or region in Texas should the role be based in?"
         ],
-        "answer": "junior"
+        "answer": "software"
       },
       {
         "questions": [
-          "Which city or region in Texas would you prefer for this junior engineer role?"
+          "Which city in Texas should the role be based in?"
         ],
-        "answer": "Bangalore"
+        "answer": "Austin"
       }
     ],
     "search_plan": {
       "titles": [
-        "Junior Engineer",
-        "Junior Software Engineer",
-        "Junior Developer"
+        "Software Engineer",
+        "Software Developer",
+        "Full Stack Software Engineer"
       ],
-      "country": "in",
-      "where": "Bangalore",
-      "max_days_old": 90,
-      "title_only": false,
+      "country": "us",
+      "where": "Austin",
+      "max_days_old": 30,
+      "title_only": true,
       "target": 60
     },
-    "retries": 1,
-    "postings_fetched": 95,
-    "postings_relevant": 93,
+    "retries": 0,
+    "postings_fetched": 98,
+    "postings_relevant": 98,
     "assumptions": [
-      "The engineering discipline is assumed to be software engineering, as it is the most common junior engineering role.",
-      "The location is interpreted as Bangalore, India, overriding the earlier mention of Texas.",
-      "The seniority level is junior, as explicitly stated.",
       "Skills come from Adzuna's shortened descriptions, so they are likely under-counted.",
       "Salaries marked as Adzuna estimates are excluded; pay period is inferred from size."
     ],

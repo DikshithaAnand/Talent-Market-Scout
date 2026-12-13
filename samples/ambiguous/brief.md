@@ -1,47 +1,44 @@
 # Talent market brief
 
-The Bangalore engineer market shows strong demand with over ninety recent postings and a diverse set of employers, including major tech firms. Salary ranges are broad, reflecting varied roles and experience levels, while common skills such as AWS, Python, and Java dominate the requirements.
+Austin’s engineering market shows a healthy mix of demand and supply, with a strong presence of top employers and a steady stream of new postings. The median salary remains competitive, reflecting the city’s appeal to skilled professionals. Overall, the market is balanced, offering good opportunities for both employers and candidates.
 
-**Hiring outlook: Competitive.** High volume of postings and multiple active employers create a competitive hiring environment.
+**Hiring outlook: Competitive.** Many employers and many openings indicate a competitive environment.
 
 ## Demand
-- Relevant postings: 93 (API matches: 755)
-- Top employers: Amazon (6), ADCI - Karnataka (5), EXL (3), Egis Group (3), SanDisk (3)
+- Relevant postings: 98 (API matches: 408)
+- Top employers: Elastic (12), Oracle Corporation (5), Emerson (4), Charles Schwab (3), Procore (3)
 
 ## Pay (per year)
-- Median INR 800,000; middle 50% 500,000 to 2,250,000
-- Disclosed by 23% (21 postings)
+- Median USD 164,850; middle 50% 132,125 to 191,000
+- Disclosed by 16% (16 postings)
 
 ## Skills
-- aws: 6% (6)
-- python: 5% (5)
-- java: 4% (4)
-- react: 4% (4)
-- cad: 3% (3)
-- graphql: 3% (3)
-- artificial intelligence: 3% (3)
-- git: 2% (2)
-- mysql: 2% (2)
-- redis: 2% (2)
+- ai: 18% (18)
+- cloud: 6% (6)
+- cloud-native: 5% (5)
+- c++: 5% (5)
+- java: 5% (5)
+- search: 5% (5)
+- linux: 4% (4)
+- python: 4% (4)
+- typescript: 3% (3)
+- c: 3% (3)
 
 ## Insights
-- [High] 23 of 93 relevant postings are from the last 7 days. (n=93)
-- [Medium] Median disclosed pay is INR 800,000 a year; middle 50% 500,000 to 2,250,000. (n=21)
-- [Low] aws appears in 6% of postings. (n=6)
-- [Low] python appears in 5% of postings. (n=5)
-- [Low] java appears in 4% of postings. (n=4)
+- [High] 53 of 98 relevant postings are from the last 7 days. (n=98)
+- [Medium] Median disclosed pay is USD 164,850 a year; middle 50% 132,125 to 191,000. (n=16)
+- [Medium] ai appears in 18% of postings. (n=18)
+- [Low] cloud appears in 6% of postings. (n=6)
+- [Low] cloud-native appears in 5% of postings. (n=5)
 
 ## Recommendations
-- Job title: Engineer Talent Market in Bangalore – Competitive Landscape
-- Salary band: 500,000 to 2,250,000 INR
-- Lead with: aws, python, java, react, cad
+- Job title: Austin Engineering Talent Market Brief
+- Salary band: 132,125 to 191,000 USD
+- Lead with: ai, cloud, cloud-native, c++, java
 
 ## Run notes
-- Asked: Could you specify the engineering discipline (e.g., software, mechanical, electrical) you are looking for? / Which city or region in Texas would you prefer for this role? / Do you have a preferred seniority level (e.g., junior, mid, senior) for the engineer? Answer: junior
-- Asked: Which city or region in Texas would you prefer for this junior engineer role? Answer: Bangalore
-- Fetched 95, relevant 93, retries 1
-- The engineering discipline is assumed to be software engineering, as it is the most common junior engineering role.
-- The location is interpreted as Bangalore, India, overriding the earlier mention of Texas.
-- The seniority level is junior, as explicitly stated.
+- Asked: Which engineering discipline are you looking for (e.g., software, civil, mechanical, electrical, etc.)? / Which city or region in Texas should the role be based in? Answer: software
+- Asked: Which city in Texas should the role be based in? Answer: Austin
+- Fetched 98, relevant 98, retries 0
 - Skills come from Adzuna's shortened descriptions, so they are likely under-counted.
 - Salaries marked as Adzuna estimates are excluded; pay period is inferred from size.
